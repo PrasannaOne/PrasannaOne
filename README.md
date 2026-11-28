@@ -17,23 +17,25 @@
 
 ## ✦ FEATURED BUILDS
 
-**Your chess companion. Starts at 200 Elo. Grows with you.**
+### <img src="https://img.shields.io/badge/♟_CHELO-8054D8?style=flat-square" alt="Chelo" />
 
-An offline-first chess companion that develops its own personality, learns from your games, builds memories, and battles other companions.
+**Your Living Chess Companion. Starts at 200 Elo. Grows with you.**
 
-**Play, train, customise, and compete.**
+Raise a companion that learns your openings, traps and habits, develops a personality of its own, and battles your friends’ companions.
 
-<a href="https://chelo.in"><img src="https://img.shields.io/badge/▶_PLAY_NOW-CHELO.IN-7C4DFF?style=for-the-badge&logoColor=white" /></a>
+<sub>Offline chess · Live PvP · Companion battles · 18K puzzles · 2,439 openings · Custom 32-piece sets</sub>
 
-<sub>Live multiplayer · Companion battles · Offline puzzles & study · Game reviews · Custom boards and piece sets</sub>
+<a href="https://chelo.in/"><img src="https://img.shields.io/badge/▶_PLAY_NOW-CHELO.IN-7C4DFF?style=for-the-badge&logoColor=white" /></a>
 
 </div>
 
-| Project | What it is |
+## ✦ CREATIONS
+
+| Creation | What it is |
 |:--|:--|
-| 💬 **Neruko** | Anonymous group chat |
-| 📻 **Airwave** | Internet radio discovery |
-| 🎮 **Bounce Tales** | Classic game revival |
+| 💬 **Neruko** | Location-based anonymous chat. |
+| 📻 **Airwave** | Discover and listen to 63K+ radio stations worldwide. |
+| 🎮 **Bounce Tales** | The classic Java ME platform adventure, rebuilt for the browser. |
 
 ---
 
@@ -41,7 +43,7 @@ An offline-first chess companion that develops its own personality, learns from 
 
 **✧ INTO**
 
-`Technology` · `Psychology` · `Economics` · `Investing`
+`Technology` · `Psychology` · `Economics`
 
 *Small ideas. Real projects. Always evolving.* 💜
 
