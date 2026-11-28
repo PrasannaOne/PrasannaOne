@@ -17,8 +17,6 @@
 
 ## ✦ FEATURED BUILDS
 
-### <img src="https://img.shields.io/badge/♟_CHELO-8054D8?style=flat-square" alt="Chelo" />
-
 **Your chess companion. Starts at 200 Elo. Grows with you.**
 
 An offline-first chess companion that develops its own personality, learns from your games, builds memories, and battles other companions.
