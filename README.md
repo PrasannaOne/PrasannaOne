@@ -17,8 +17,6 @@
 
 ## ✦ FEATURED BUILDS
 
-### <img src="https://img.shields.io/badge/♟_CHELO-8054D8?style=flat-square" alt="Chelo" />
-
 **Your Living Chess Companion. Starts at 200 Elo. Grows with you.**
 
 Raise a companion that learns your openings, traps and habits, develops a personality of its own, and battles your friends’ companions.
